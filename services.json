@@ -1,0 +1,29 @@
+{
+    "services": [
+        {
+            "name": "Spooler",
+            "displayName": "Print Spooler",
+            "restartOnFailure": true
+        },
+        {
+            "name": "wuauserv",
+            "displayName": "Windows Update",
+            "restartOnFailure": true
+        },
+        {
+            "name": "W32Time",
+            "displayName": "Windows Time",
+            "restartOnFailure": true
+        },
+        {
+            "name": "BITS",
+            "displayName": "Background Intelligent Transfer Service",
+            "restartOnFailure": false
+        }
+    ],
+    "settings": {
+        "defaultInterval": 60,
+        "defaultMaxRetries": 3,
+        "defaultLogPath": "./service-monitor.log"
+    }
+}
